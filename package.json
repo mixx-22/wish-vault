@@ -1,0 +1,26 @@
+{
+  "name": "gift-wishlist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gift exchange wish list lookup by code name",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mixx-22/wish-vault.git"
+  },
+  "homepage": "https://mixx-22.github.io/wish-vault/",
+  "scripts": {
+    "develop": "gatsby develop",
+    "start": "gatsby develop",
+    "build": "gatsby build --prefix-paths",
+    "serve": "gatsby serve --prefix-paths",
+    "clean": "gatsby clean"
+  },
+  "dependencies": {
+    "gatsby": "^5.13.0",
+    "gatsby-plugin-manifest": "^5.16.0",
+    "gatsby-plugin-offline": "^6.16.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-snowfall": "^2.4.0"
+  }
+}
