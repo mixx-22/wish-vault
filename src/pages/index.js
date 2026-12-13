@@ -3,10 +3,7 @@ import { withPrefix } from "gatsby";
 import Snowfall from "react-snowfall";
 import wishlists from "../data/wishlists.json";
 import WishCard from "../components/WishCard";
-import {
-  accessCodeFor,
-  visibleWishItems,
-} from "../utils";
+import { accessCodeFor, visibleWishItems } from "../utils";
 
 export default function IndexPage() {
   const [code, setCode] = React.useState("");
@@ -93,7 +90,7 @@ export default function IndexPage() {
         <div
           className={`splash-screen${splashLeaving ? " splash-screen--leaving" : ""}`}
           role="status"
-          aria-label="Loading Gift Exchange Wish List"
+          aria-label="Loading Holiday Wish Vault"
         >
           <div className="splash-background" aria-hidden="true" />
           <div className="splash-snowfall" aria-hidden="true">
@@ -180,7 +177,7 @@ export default function IndexPage() {
           <section id="result">
             <header className="print-header">
               <p>Holiday Wish Vault</p>
-              <span>As Watson SF · Gift Exchange Wish List</span>
+              <span>As Watson SF</span>
             </header>
             <div className="result-head">
               <div>
@@ -222,7 +219,7 @@ export const Head = () => (
       name="description"
       content="Enter a private 6-digit code to view a gift exchange wish list."
     />
-    <title>Gift Exchange Wish List</title>
+    <title>Holiday Wish Vault</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       rel="stylesheet"

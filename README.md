@@ -1,4 +1,4 @@
-# Gift Exchange Wish List
+# Holiday Wish Vault - As Watson SF
 
 Enter a code name, see that person's 3-item wish list, then download or print it.
 Built with Gatsby 5 + React 18, deployed to GitHub Pages.
